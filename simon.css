@@ -1,0 +1,52 @@
+*{
+    text-align: center;
+}
+.container{
+    display: flex;
+    margin: auto;
+    width: fit-content;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    border: 4px solid black;
+    border-radius: 20px;
+    margin: 10px;
+}
+.box1{
+    background-color: rgb(209, 64, 88);
+}
+.box2{
+    background-color: rgb(15, 174, 180);
+}
+.box3{
+    background-color: greenyellow;
+}
+.box4{
+    background-color: rgb(118, 106, 234);
+}
+.flash{
+    background-color: white;
+}
+.flashR{
+    background-color: red;
+}
+h3{
+    position: absolute;
+    left:75vw;
+}
+.instruc{
+    border: 1px solid black;
+    width: 25vw;
+    position: absolute;
+    top: 130px;
+    left: 70px;
+    line-height: 30px;
+    background-color: rgb(249, 247, 223);
+    height: 58vh;
+    font-size: large;
+}
+li{
+    text-align: left;
+}
